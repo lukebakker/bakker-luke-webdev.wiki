@@ -8,3 +8,5 @@ In order to use this you are going to need to obtain an API key (these expire in
 this should give an API key. Then you need to paste that into the 'key' variable name in assignments/testApi/testDeviantArt/app.js. I would have done this through the use of a button but I don't know how to yet and the deadline is kind of close. 
 
 Heroku: https://bakker-luke-webdev.herokuapp.com/assignment/testApi/testDeviantArt/
+
+if you click search popular art it will return a feed of currently trending pieces. searching by tags allows for searches of 1 word. e.g. 'batman'.
