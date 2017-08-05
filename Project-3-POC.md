@@ -10,3 +10,5 @@ this should give an API key. Then you need to paste that into the 'key' variable
 Heroku: https://bakker-luke-webdev.herokuapp.com/assignment/testApi/testDeviantArt/
 
 if you click search popular art it will return a feed of currently trending pieces. searching by tags allows for searches of 1 word. e.g. 'batman'.
+
+It is also worth noting that you will need an extension called CORS installed on chrome to allow the results to be returned. 
