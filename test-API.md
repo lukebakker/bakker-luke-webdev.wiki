@@ -1,1 +1,5 @@
-test API
+IMPORTANT: when I was integrating this with my app I found that I needed to have a chrome add on called CORS. So if you're having trouble getting this to work then I think it needs to be on a browser with a CORS add on. I would say chrome is best so please use chrome for best results.
+
+In order to test the API you first should log in. After that you should be on the home page. The home page should populate with new art related to the art that you have previously favorited. You then can favorite them if you wish. If you click the little fire icon on the navbar then you can load up what is currently trending. Using the search field in the nav bar you can search for art by tags. A good example is 'star wars' or 'GOT' or 'landscape' really anything should work though. 
+
+Thats pretty much it. If you have a diverse bunch of favorites you can try refreshing the page or navigating away and then coming back to load different results based on some of your other favorites.
