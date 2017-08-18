@@ -1,1 +1,1 @@
-detail view
+To test the detail view you should navigate to the profile page, then click the view my albums button in the upper left part of the navbar. Then you should see a list of albums. Click on one of their names. 
