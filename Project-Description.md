@@ -16,7 +16,7 @@ Thats pretty much it. If you have a diverse bunch of favorites you can try refre
 
 TEST USER INFO:
 
-To test the user info you will need to log in as any user(admin has the most features). Once you log in you should see a page with the users: first name, last name, username(immutable), email, and date of birth. If you change any of them you need to click update in order to save them when you leave the page.
+To test the user info you will need to log in as any user(admin has the most features). Once you log in you should see the home page. If you click the profile icon you should see a page with the users: first name, last name, username(immutable), email, and date of birth. If you change any of them you need to click update in order to save them when you leave the page.
 
 Users have albums. If you want to see the albums that belong to a user you should navigate to the profile page and then click 'view my albums' in the upper left corner. This will display the albums that belong to that user. You also have the option to create a new album. If you press the 'Add a new album' button then you should see a new window with a text box to pick a name for your new album. If instead of creating a new album you wish to edit an existing album you need only click on the cog on the right hand side. If you want to simply view an album, click on its name.
 
